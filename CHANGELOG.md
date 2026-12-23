@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.1] - 2026-12-23
+
+### Changed
+
+- Refresh the Composer lock file and development dependencies.
+
 ## [3.0.0] - 2026-10-10
 
 This release uses a major version because it includes backward-incompatible
